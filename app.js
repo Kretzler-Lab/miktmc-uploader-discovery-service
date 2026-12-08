@@ -261,6 +261,12 @@ const kpmpMembers = [
         entityId: "https://idp.chop.edu/idp/shibboleth"
     },
     {
+        short: "slu",
+        institution: "Saint Louis University",
+        entityId: "https://sso.slu.edu/idp"
+    },
+
+    {
         short: "vcu",
         institution: "Virginia Commonwealth University",
         entityId: "https://shibboleth.vcu.edu/idp/shibboleth"
