@@ -183,7 +183,7 @@ const kpmpMembers = [
     {
         short: "miami",
         institution: "University of Miami",
-        entityId: "https://caneid.miami.edu/idp/shibboleth"
+        entityId: "https://sso.miami.edu/idp"
     },
     {
         short: "ecu",
@@ -260,6 +260,12 @@ const kpmpMembers = [
         institution: "Children's Hospital of Philadelphia",
         entityId: "https://idp.chop.edu/idp/shibboleth"
     },
+    {
+        short: "slu",
+        institution: "Saint Louis University",
+        entityId: "https://sso.slu.edu/idp"
+    },
+
     {
         short: "vcu",
         institution: "Virginia Commonwealth University",
